@@ -1,0 +1,10 @@
+name = input("Enter a Name: ")
+usn = int(input("Enter USN: "))
+college = input("Enter College name: ")
+city = input("Enter the city: ")
+
+print("\n---Student Information---")
+print("Name: ",name)
+print("USN: ",usn)
+print("College: ",college)
+print("City: ",city)
